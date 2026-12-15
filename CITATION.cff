@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+title: "fisher-information-optimal-input-locations"
+type: software
+authors:
+  - family-names: "Jana"
+    given-names: "Debasish"
+  - family-names: "Mukhopadhyay"
+    given-names: "Suparno"
+  - family-names: "Ray-Chaudhuri"
+    given-names: "Samit"
+license: MIT
+repository-code: "https://github.com/djdebasish93/fisher-information-optimal-input-locations"
+preferred-citation:
+  type: article
+  title: "Fisher information-based optimal input locations for modal identification"
+  authors:
+    - family-names: "Jana"
+      given-names: "Debasish"
+    - family-names: "Mukhopadhyay"
+      given-names: "Suparno"
+    - family-names: "Ray-Chaudhuri"
+      given-names: "Samit"
+  journal: "Journal of Sound and Vibration"
+  volume: "459"
+  start: "114833"
+  year: 2019
+  doi: "10.1016/j.jsv.2019.06.040"
