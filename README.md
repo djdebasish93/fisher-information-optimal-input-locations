@@ -49,6 +49,12 @@ All code is MATLAB.
 
 No measured data are needed for the numerical studies; responses are simulated by the scripts.
 
+The measured laboratory truss data (raw acceleration records, processed results and a sketch of the setup) are archived on Zenodo:
+
+> **Dataset DOI: [10.5281/zenodo.25267731](https://doi.org/10.5281/zenodo.25267731)**
+
+If you use the data, please cite both the paper and the dataset.
+
 ## Third-party code
 
 - `optrealms.m` converts complex mode shapes to their most-real form. It is a 25-line utility signed only "HL, 2010" whose source we could not trace, so it is not redistributed here. The ERA identification scripts call it; please contact the authors for a copy.
@@ -61,7 +67,7 @@ This is research code released as it was used for the paper. It has been organiz
 
 ### Not included
 - `NoiseFisherInc.m`, an early trial of the noise study, superseded by `Shear_Modal_Fisher_SingleAct_Noise.m`.
-- The paper's damage-localization example and the analysis of the laboratory truss experiment. The damage-locating-vector scripts are in the companion EURODYN 2017 repository (`optimal-input-location-modal-identification-eurodyn2017`); the experimental data are available from the corresponding author on reasonable request.
+- The paper's damage-localization example and the analysis of the laboratory truss experiment. The damage-locating-vector scripts are in the companion EURODYN 2017 repository (`optimal-input-location-modal-identification-eurodyn2017`); the experimental data are on Zenodo ([10.5281/zenodo.25267731](https://doi.org/10.5281/zenodo.25267731)).
 
 ## License
 
